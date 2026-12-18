@@ -10,6 +10,6 @@
 8. **Never link ext/sockets.** `Socket` is resolved by class name at call time behind `KQ_HAVE_SOCKETS`.
 9. **Property writes go through `ZEND_TRY_ASSIGN_*`** so references held on a property are assigned through.
 10. **NTS and ZTS.** State lives only in module globals. Every change builds and passes Pest on `php84` and `zhp` (Homebrew NTS and ZTS) and in CI; a module built with one PHP's `phpize` does not load in the other.
-11. **Tests are Pest v4 and hardware-free**: socket pairs, timers, user events, `/dev/fd`, a child signal. Expected values come from the constants.
+11. **Tests are Pest v5 and hardware-free**: socket pairs, timers, user events, `/dev/fd`, a child signal. Expected values come from the constants.
 12. **Durable facts go in `.okf`.** Update the matching concept, bump its `generated.at`, append `.okf/log.md`. The bundle documents the package, never a session.
 13. **Version**: `PHP_KQUEUE_VERSION` moves only past a published tag; tags drive Packagist.

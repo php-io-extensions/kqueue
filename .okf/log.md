@@ -1,5 +1,9 @@
 # Log
 
+## 2026-12-17
+
+* **Version**: 0.12.0 in `PHP_KQUEUE_VERSION` (`php_kqueue.h`); `branch-alias` `dev-main` is `0.12.x-dev`. CI builds and tests PHP 8.6 beside 8.4 and 8.5; the suite moves to Pest 5, since Pest 4 does not install on PHP 8.6. No API or behaviour change.
+
 ## 2026-10-28
 
 * **Version**: 0.11.0 in `PHP_KQUEUE_VERSION` (`php_kqueue.h`); `branch-alias` `dev-main` is `0.11.x-dev`. Promoted with the Venusian 0.11 ecosystem. No API or behaviour change; built and loaded on Homebrew PHP 8.4 NTS and ZTS.

@@ -48,7 +48,7 @@ Z=/opt/homebrew/opt/php@8.4-zts/bin; $Z/phpize && ./configure --enable-kqueue --
 
 # Test
 
-Pest v4, hardware-free: `stream_socket_pair`, `socket_create_pair`, timers, user events, `pcntl_alarm` for `EINTR`. `tests/Pest.php` refuses to run without the extension loaded and resolves a stream's fd through `/dev/fd` (inode + mode match), since PHP has no public fd accessor.
+Pest v5, hardware-free: `stream_socket_pair`, `socket_create_pair`, timers, user events, `pcntl_alarm` for `EINTR`. `tests/Pest.php` refuses to run without the extension loaded and resolves a stream's fd through `/dev/fd` (inode + mode match), since PHP has no public fd accessor.
 
 ```bash
 composer install
@@ -59,7 +59,7 @@ php -n -d extension="$PWD/modules/kqueue.so" -d memory_limit=128M vendor/bin/pes
 
 # CI
 
-`macos-15` × PHP `8.4`, `8.5` × `nts`, `zts` with `shivammathur/setup-php`. Steps: phpize/configure/make, load check with `php -n -d extension=…`, `--ri kqueue`, then `composer install` and Pest.[^ci]
+`macos-15` × PHP `8.4`, `8.5`, `8.6` × `nts`, `zts` with `shivammathur/setup-php`. Steps: phpize/configure/make, load check with `php -n -d extension=…`, `--ri kqueue`, then `composer install` and Pest.[^ci]
 
 # Installer
 
